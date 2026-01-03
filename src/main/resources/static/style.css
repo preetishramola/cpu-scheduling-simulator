@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background: #f9fafb;
+}
+
+h1 {
+    margin-bottom: 15px;
+}
+
+.controls {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+table {
+    border-collapse: collapse;
+    margin-bottom: 25px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 6px 10px;
+    text-align: center;
+}
+
+#gantt-container {
+    overflow-x: auto;
+    border: 1px solid #ccc;
+    padding: 10px;
+    background: white;
+}
+
+#gantt {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+/* Gantt blocks */
+.gantt-block {
+    position: relative;
+    min-width: 45px;
+    height: 60px;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Time labels */
+.gantt-time {
+    position: absolute;
+    bottom: -20px;
+    font-size: 11px;
+    color: black;
+    white-space: nowrap;
+}

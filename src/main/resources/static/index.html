@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CPU Scheduling Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>CPU Scheduling Simulator</h1>
+
+<div class="controls">
+    <label>
+        Algorithm:
+        <select id="algorithm">
+            <option value="FCFS">FCFS</option>
+            <option value="RR">Round Robin</option>
+        </select>
+    </label>
+
+    <label>
+        Quantum:
+        <input type="number" id="quantum" value="4" min="1">
+    </label>
+
+    <button onclick="addProcess()">Add Process</button>
+    <button onclick="simulate()">Simulate</button>
+</div>
+
+<table id="processTable">
+    <thead>
+    <tr>
+        <th>Process</th>
+        <th>Arrival</th>
+        <th>Burst</th>
+    </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+
+<h2>Gantt Chart</h2>
+<div id="gantt-container">
+    <div id="gantt"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
